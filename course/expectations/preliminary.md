@@ -23,4 +23,4 @@
 
 ## Blackboard submission
 
-Repository URL; Project URL; preliminary PDF; Product Backlog and Current Iteration planning snapshot; other instructor-requested artifacts. Do not assert a preliminary tag or standalone grade unless announced.
+Submit preliminary PDF by Monday of the presentation week at 1:45 PM Central (confirm any preliminary-specific exception in Blackboard). Repository URL; Project URL; preliminary PDF; Product Backlog and Current Iteration planning screenshot; other instructor-requested artifacts. Do not assert a preliminary tag or standalone grade unless announced.

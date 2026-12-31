@@ -24,3 +24,5 @@ This is an assessment of delivered features against agreed expectations, not a t
 ## Evidence and submission
 
 Final software link or access instructions, final repository/tag, feature assessment with verification, sponsor feedback through approved channels, README and relevant documented limitations. Demo and video may support this assessment; presentation/video communication are separately graded. The instructor will specify any scoring weights or deployment requirements. A strong GitHub workflow is not proof of working functionality.
+
+The final [single ZIP submission](final-zip.md) includes the tagged repository, all completed documents and actual video file.

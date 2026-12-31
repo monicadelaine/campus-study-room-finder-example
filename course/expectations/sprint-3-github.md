@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | Mechanics | Correct final backlog statuses, assigned work and traceability; all scheduled stand-ups; closed completed issues; unresolved work remains visible and replanned or handed off. Correct earlier workflow problems and push final submission tag. | GitHub Project, Issues/PRs, final plan/results, Remaining Backlog, tag |
 | Progress | Sustained incremental work through final integration; meaningful PRs and commits, test results, defect fixes and explicit limitations. Explain what changed and why; record sponsor feedback and response. Identify actual contributions and corrections. Show progress toward agreed goal honestly, even if features remain. | PRs, commits, test runs, relevant Issues, evidence index, review |
-| Documentation | Complete course PDF, planning/review/retrospective; handoff Markdown completed to match delivered system; test plan, test cases and automated scripts when applicable, with execution evidence and limitations. Resolve earlier structural/content feedback and record unresolved deficiencies. README links to relevant handoff and evidence. | course/iterations/iteration-3/, course/presentations/, docs/, tests/, README |
+| Documentation | Complete course PDF, planning/review/retrospective; handoff Markdown completed to match delivered system; test plan, test cases and automated scripts when applicable, with execution evidence and limitations. Resolve earlier structural/content feedback and record unresolved deficiencies. README links to relevant handoff and evidence. | course/iterations/iteration-3/, docs/, tests/, README |
 
 ## Proposed rubric (instructor approval pending)
 
@@ -27,4 +27,4 @@ Use [iteration-3/evidence.md](../iterations/iteration-3/evidence.md) to link all
 
 ## Submit
 
-[Common sprint submission](../../ITERATION-SUBMISSION.md); `iteration-3-submission`, final snapshots/Remaining Backlog, all scheduled stand-ups, course records and evidence index. Link [final software](final-software.md), [assigned documentation](assigned-documentation.md), [final presentation](presentations.md#sprint-3--final-outcomes) and [video](project-video.md) via their separately defined Blackboard assignments. Use instructor-announced cutoffs.
+[Common sprint submission](../../ITERATION-SUBMISSION.md); `sprint-3-deliverable`, committed final view screenshots/Remaining Backlog, all scheduled stand-ups, course records, submitted presentation.pdf and evidence index. Upload the [final ZIP](final-zip.md) containing the tagged repository, documents and playable video. Link [final software](final-software.md), [assigned documentation](assigned-documentation.md), [final presentation](presentations.md#sprint-3--final-outcomes) and [video](project-video.md) via their separately defined Blackboard assignments. Use instructor-announced cutoffs.

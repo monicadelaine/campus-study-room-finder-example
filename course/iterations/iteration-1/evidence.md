@@ -4,9 +4,9 @@ Link the original artifacts rather than recopying their contents. Complete at su
 
 ## Mechanics
 
-- Planning snapshot:
-- Results snapshot:
-- Product Backlog / other view snapshots:
+- Planning screenshot (path, timestamp, Project view URL):
+- Results screenshot (path, timestamp, Project view URL):
+- Product Backlog, Team Contributions, Engineering & Quality Work, Decisions & Investigations and Remaining Backlog screenshots (paths, timestamps, view URLs):
 - All scheduled stand-up Issue links (date + link):
 - Repository tag:
 

@@ -4,7 +4,7 @@
 
 ## Graded items
 
-Each link explains what is evaluated, what evidence is expected and what to submit. A sprint is called an "Iteration" in the Project field, filenames and tags.
+Each link explains what is evaluated, what evidence is expected and what to submit. A sprint is called an "Iteration" in the Project field and directory names; submission tags use `sprint-N-deliverable`.
 
 | Graded item | Course weight | Expectations |
 | --- | ---: | --- |
@@ -52,8 +52,9 @@ Evidence may support different assessments, but score the actual criterion, do n
 
 - [GitHub setup](GITHUB-STUDENT-SETUP.md) and [Project views](GitHub-Project-Views-Student-Instructions.md)
 - [Common sprint submission specification](ITERATION-SUBMISSION.md)
+- [Final ZIP submission checklist](course/expectations/final-zip.md)
 - [Course evidence templates](course/README.md)
 - [Handoff documentation](docs/README.md)
 - [Worked example of traceability](course/expectations/worked-example.md)
 
-Use the course schedule for presentation dates, the announced GitHub evaluation deadline for repository submissions and the Blackboard assignment for exact upload requirements. They need not be the same date. No stand-ups in presentation weeks or spring break. During regular active project weeks, two in-class and one virtual stand-up; students may meet in class independently when the instructor is absent. Submit links to **all scheduled meetings**, not just three total. No grade should be based on a threshold not published to students.
+Presentation PDFs are due Monday of the presentation week at 1:45 PM Central. Other assignments, including sprint GitHub deliverables, are due Wednesday of their scheduled week at 11:59 PM Central, unless the instructor announces an exception (confirm final Sprint 3 cutoff in Blackboard). Commit each sprint's PDF and required view screenshots with its iteration records; push the matching `sprint-N-deliverable` tag. At final submission upload one ZIP containing the tagged repository, documents and actual project video. No stand-ups in presentation weeks or spring break. During regular active project weeks, two in-class and one virtual stand-up; students may meet in class independently when the instructor is absent. Submit links to **all scheduled meetings**, not just three total. No grade should be based on a threshold not published to students.

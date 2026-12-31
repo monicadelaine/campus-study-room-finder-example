@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | Mechanics | Maintain Product Backlog and Current Iteration, assign all selected work, show real completion status, move/replan unfinished work after capturing results; link completed items to specific evidence; use issue/PR templates; all scheduled stand-ups labeled, dated, individually authored and properly closed | GitHub Project, Issues/PRs, snapshots, stand-up Issues and comments |
 | Progress | Regular incremental work across the sprint; meaningful commit messages and substantive PRs with descriptions, tests/verification and related backlog items. Show plan vs actual, distribution of responsibility, blockers, sponsor feedback and adjustments. Avoid last-minute uploads or repeated evidence unrelated to new work | PRs/commits, tests, planning/review, stand-up comments, evidence index |
-| Documentation | Required directories and all sprint course records/PDF present, Markdown organized, README updated. Start handoff documents and record engineering decisions/report artifacts in appropriate locations. Note content gaps for Sprint 3. | course/iterations/iteration-2/, course/presentations/, docs/, README |
+| Documentation | Required directories and all sprint course records/PDF present, Markdown organized, README updated. Start handoff documents and record engineering decisions/report artifacts in appropriate locations. Note content gaps for Sprint 3. | course/iterations/iteration-2/, docs/, README |
 
 ## Rubric (prior instructor-approved point distribution; review applicability for Spring)
 
@@ -36,4 +36,4 @@ Students should use distinct relevant evidence of new work across most active st
 
 ## Submit
 
-[Common sprint submission](../../ITERATION-SUBMISSION.md); tagged state `iteration-2-submission`, all scheduled stand-up Issues, plan/results and other snapshots, updated course records and evidence index. [Sprint 2 presentation](presentations.md#sprint-2--progress-and-adjustment) is a separately assessed item.
+[Common sprint submission](../../ITERATION-SUBMISSION.md); tagged state `sprint-2-deliverable`, all scheduled stand-up Issues, committed view screenshots (including planning and results), updated course records, submitted presentation.pdf and evidence index. [Sprint 2 presentation](presentations.md#sprint-2--progress-and-adjustment) is a separately assessed item.

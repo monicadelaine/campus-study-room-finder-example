@@ -7,7 +7,7 @@ senior design project. It should make the current backlog, iteration
 work, responsibilities, engineering work, and remaining work easy to
 understand.
 
-The LMS is used to preserve **point-in-time submission snapshots**.
+Screenshots committed in the iteration directory preserve **point-in-time submission snapshots**.
 GitHub Project itself continues to change as the project progresses.
 
 You should create the six saved views described below.
@@ -130,7 +130,7 @@ After sponsor/team planning, this view represents:
 
 > **What we intend to accomplish during this iteration.**
 
-Take the required **LMS planning snapshot** after planning is complete.
+Take the required **planning screenshot** after planning is complete.
 
 ### At the iteration deadline
 
@@ -138,7 +138,7 @@ The same view now represents:
 
 > **What actually happened during the iteration.**
 
-Take the required **LMS results snapshot** at the iteration deadline.
+Take the required **results screenshot** at the iteration deadline.
 
 Do **not** remove unfinished work to make the iteration appear complete.
 
@@ -156,7 +156,7 @@ should remain visible with their actual status.
 
 You do not need separate permanent Plan and Results views.
 
-The distinction is the **time at which the LMS snapshot is taken**:
+The distinction is the **time at which the committed screenshot is taken**:
 
   -----------------------------------------------------------------------
   Snapshot                            Meaning
@@ -391,19 +391,19 @@ is ending.
 GitHub Project is a **living record**. The Project will continue to
 change after each submission.
 
-For this reason, the LMS submission preserves point-in-time evidence.
+For this reason, commit the view screenshots in `course/iterations/iteration-N/views/` as point-in-time evidence.
 
-For each iteration, you may be asked to submit snapshots or links
-showing the current state of views such as:
+For each iteration, save screenshots of all required views:
 
 -   Product Backlog;
 -   Current Iteration after planning;
 -   Current Iteration at the deadline;
 -   Team Contributions;
 -   Engineering & Quality Work;
+-   Decisions & Investigations;
 -   Remaining Backlog.
 
-Follow the specific LMS assignment for the required submission items.
+Follow the [common sprint submission specification](ITERATION-SUBMISSION.md) for screenshot filenames and dates. Capture all rows, using multiple images where needed. Save planning at sprint start and results just before submission.
 
 ------------------------------------------------------------------------
 
@@ -411,9 +411,9 @@ Follow the specific LMS assignment for the required submission items.
 
 At each iteration deadline, the team also creates an annotated Git tag:
 
--   `iteration-1-submission`
--   `iteration-2-submission`
--   `iteration-3-submission`
+-   `sprint-1-deliverable`
+-   `sprint-2-deliverable`
+-   `sprint-3-deliverable`
 
 The tag preserves the exact repository state at the submission point,
 including:
@@ -432,7 +432,7 @@ Therefore:
 
 **Git tag = repository snapshot**
 
-**LMS Project-view snapshot = project-management snapshot**
+**Committed Project-view screenshots = project-management snapshot**
 
 Both provide useful evidence of the project state at an iteration
 deadline.
@@ -453,6 +453,6 @@ Before an iteration submission, verify that:
 -   [ ] Important investigations and decisions are visible.
 -   [ ] Done items contain appropriate completion evidence.
 -   [ ] Remaining Backlog accurately represents known unfinished work.
--   [ ] Required LMS snapshots/links have been captured.
+-   [ ] All required view screenshots have been committed in the iteration views directory.
 -   [ ] The appropriate iteration submission tag has been created and
     pushed.

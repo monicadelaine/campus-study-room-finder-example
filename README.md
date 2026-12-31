@@ -40,8 +40,8 @@ Durable documentation intended for users, sponsors, future developers, deployers
 
 ## Course / Process Records
 Semester-specific records live under [`course/`](course/):
-- presentation PDFs under `course/presentations/`
-- iteration planning, review, and retrospective documents under `course/iterations/iteration-N/`
+- preliminary presentation PDF under `course/presentations/`
+- sprint presentation PDF, planning, review, retrospective, evidence index, and required GitHub Project screenshots under `course/iterations/iteration-N/`
 
 These records remain in version control for grading/history but are separate from the handoff documentation set. Formal stand-ups are GitHub Issues/comments, not Markdown files.
 
@@ -55,8 +55,8 @@ pytest -q
 
 ## Iteration Submission Tags
 At each deadline create and push an annotated tag:
-- `iteration-1-submission`
-- `iteration-2-submission`
-- `iteration-3-submission`
+- `sprint-1-deliverable`
+- `sprint-2-deliverable`
+- `sprint-3-deliverable`
 
-Do not move/delete a submitted tag. The tag freezes repository content; LMS snapshots preserve the GitHub Project/Issue state at the deadline.
+Do not move/delete a submitted tag. The tag freezes repository files, including screenshots saved with the iteration. The final [ZIP](course/expectations/final-zip.md) includes the tagged repository, completed documents and actual video.

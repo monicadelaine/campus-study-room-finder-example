@@ -8,9 +8,9 @@
 | --- | --- | --- |
 | Mechanics | Standard labels, fields, saved views, Issue/PR templates, accessible repo, README navigation; real prioritized backlog, selected/assigned work, statuses and plan/results snapshot; first substantive work follows Issue → branch → PR → review/test → merge → Done; each required stand-up separately recorded | Repository, .github/, GitHub Project, Issues, PRs, README |
 | Progress | Sponsor-informed iteration goal, credible initial development/setup/investigations and working integrated progress appropriate to project phase; each member has identifiable work; plan vs actual and blockers recorded; basic testing and evidence where applicable | Planning/review, Issues, PRs, commits, tests, demo evidence; all scheduled stand-up comments |
-| Documentation | Required course structure and presentation PDF, planning/review/retrospective; required handoff directories exist; existing Markdown content and significant investigations/decisions in appropriate location | course/iterations/iteration-1/, course/presentations/, docs/, README |
+| Documentation | Required course structure and presentation PDF, planning/review/retrospective; required handoff directories exist; existing Markdown content and significant investigations/decisions in appropriate location | course/iterations/iteration-1/, docs/, README |
 
-Required handoff directories: `docs/user-guide/`, `docs/development-guide/`, `docs/deployment-guide/`, `docs/testing/`, `docs/security/`, `docs/faq/`. Use `docs/decisions/`, `docs/investigations/`, `docs/recommendations/` when corresponding work exists. Directories must contain tracked files (a README or meaningful starter document is acceptable at this stage). Required course structure: `course/presentations/`, `course/iterations/iteration-1/`; required individual files are listed in the submission checklist.
+Required handoff directories: `docs/user-guide/`, `docs/development-guide/`, `docs/deployment-guide/`, `docs/testing/`, `docs/security/`, `docs/faq/`. Use `docs/decisions/`, `docs/investigations/`, `docs/recommendations/` when corresponding work exists. Directories must contain tracked files (a README or meaningful starter document is acceptable at this stage). Required course structure: `course/iterations/iteration-1/` (including presentation.pdf and views/); required individual files are listed in the submission checklist.
 
 ## Proposed rubric (instructor approval pending)
 
@@ -25,4 +25,4 @@ Proposed interpretation: deduct one point for each incorrectly structured requir
 
 ## Submit
 
-[Common sprint submission](../../ITERATION-SUBMISSION.md); tagged state `iteration-1-submission`, plan/results snapshots, all required stand-ups, committed PDF, planning/review/retrospective and short evidence index. [Sprint 1 presentation](presentations.md#sprint-1--initial-results) is assessed separately. A functioning integrated demo is expected for the presentation; the amount of functionality is not the GitHub rubric.
+[Common sprint submission](../../ITERATION-SUBMISSION.md); tagged state `sprint-1-deliverable`, committed view screenshots (including planning and results), all required stand-ups, Monday-submitted PDF in the iteration directory, planning/review/retrospective and short evidence index. [Sprint 1 presentation](presentations.md#sprint-1--initial-results) is assessed separately. A functioning integrated demo is expected for the presentation; the amount of functionality is not the GitHub rubric.

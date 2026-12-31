@@ -1,8 +1,18 @@
-# Campus Study Room Finder — Clean Senior Design Example
+# Campus Study Room Finder — Spring 2027 Senior Design Example (review draft)
 
 The repository demonstrates the complete engineering workflow:
 
 **Issue → Project planning → branch → tests → implementation/documentation → Pull Request → review/checks → merge → Done**
+
+## Course expectations — start here
+
+- [Grade-to-expectation guide for every assessed item](CS495_Deliverable_Descriptions.md)
+- [Preliminary setup and presentation](course/expectations/preliminary.md)
+- [Sprint 1 GitHub](course/expectations/sprint-1-github.md) · [Sprint 2 GitHub](course/expectations/sprint-2-github.md) · [Sprint 3 GitHub](course/expectations/sprint-3-github.md)
+- [Presentation expectations](course/expectations/presentations.md) · [Final software feature assessment](course/expectations/final-software.md) · [Assigned documentation](course/expectations/assigned-documentation.md)
+- [Common submission checklist](ITERATION-SUBMISSION.md) · [Worked issue-to-evidence example](course/expectations/worked-example.md)
+
+Spring instructions are a review draft; approved Blackboard criteria and assignment deadlines govern. The example application remains a clean baseline, not a finished semester project. Fall materials are preserved in the archival version.
 
 ## Project Goal
 Help students identify study rooms based on location, group size, and desired features.

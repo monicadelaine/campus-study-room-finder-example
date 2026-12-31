@@ -1,310 +1,59 @@
-# CS 495 LMS Deliverable Descriptions
-
-GitHub is the authoritative project record. LMS submissions are snapshots and links to the current state.
-GitHub IDs: monicadelaine and chirix33 
-
-***All submissions are due at 1:30pm***
-
-## 1. Project Setup, Initial Backlog, and Preliminary Presentation (9/3)
-
-**Purpose:** Establish the working engineering environment and show that the team understands the project, sponsor need, initial scope, risks, and first iteration plan.
-
-**Required contents/activities:**
-
-- GitHub repository created and collaborators added, including instructor and TA.
-- Standard labels/tags, Project fields, and required Project views created.
-- Initial Product Backlog entered as Issues, with priorities and acceptance criteria where ready.
-- Setup work represented as Issues and linked to commits/PRs where repository content changes.
-- README established as the project landing page with project purpose, team, status, documentation links, GitHub Project link, and course-deliverable links.
-- Preliminary presentation exported as PDF and committed under course/presentations/.
-- Initial handoff documentation structure created under docs/.
-- Course/process structure created under course/.
-
-**Where documented in GitHub:** README.md; repository; GitHub Project; Issues; PRs/commits; docs/; course/; course/presentations/preliminary-presentation.pdf
-
-**Project views to use:** Product Backlog; Current Iteration — planning snapshot; Team Contributions; Engineering & Quality Work; Decisions & Investigations; Remaining Backlog
-
-**What to submit in LMS:**
-
-- Repository URL
-- GitHub Project URL
-- Preliminary presentation PDF link/path
-- Product Backlog snapshot
-- Current Iteration — planning snapshot snapshot
-- Git tag name if required at checkpoint
-
-**Quality indicators:**
-
-- Initial backlog is not just a wish list; it distinguishes features, setup, documentation, testing, investigations, and risks.
-- README provides a clear project landing page and points to the actual GitHub artifacts.
-- Preliminary presentation shows actual project state and links to GitHub evidence.
-
-## 2. Preliminary Presentation (9/3)
-
-**Purpose:** Communicate the project problem, sponsor need, current understanding, initial plan, and what decisions are still unresolved.
-
-**Required contents/activities:**
-
-- Project title, team, sponsor/client, and one-sentence purpose.
-- Problem/need, users, stakeholders, proposed solution, and initial scope.
-- Major Product Backlog themes and highest-priority Issues.
-- GitHub Project view showing the initial backlog and Current Iteration — planning snapshot.
-- Architecture/technology approach: distinguish decided items from investigations.
-- Quality strategy: baseline tests, PR workflow, Definition of Done, documentation expectations.
-- Risks/dependencies/unknowns and questions for sponsor.
-- Current demonstration of repository, Project, README, tests, or prototype.
-
-**Where documented in GitHub:** PDF committed to course/presentations/preliminary-presentation.pdf and linked from README.
-
-**Project views to use:** Product Backlog; Current Iteration — planning snapshot; Decisions & Investigations; Engineering & Quality Work
-
-**What to submit in LMS:**
-
-- Presentation PDF in LMS or link to committed PDF
-- Repository/README link
-- Project view screenshots/links used in presentation
-
-**Quality indicators:**
-
-- Presentation reflects actual state; it does not claim functionality that is not implemented.
-- Students can explain how Issues, PRs, docs, tests, and Project views connect to the plan.
-
-## 4. Iteration 1 Submission (9/24)
-
-**Purpose:** Provide a point-in-time snapshot of the GitHub project record at the Iteration 1 deadline, including what was planned, what was completed, and what remains.
-
-**Required contents/activities:**
-
-- Sponsor planning record with Iteration Goal.
-- Current Iteration — planning snapshot view captured after planning.
-- Current Iteration — results snapshot view captured at deadline; incomplete and blocked work must remain visible.
-- Product Backlog snapshot.
-- Team Contributions snapshot.
-- Engineering & Quality Work snapshot.
-- Formal stand-up Issue links; at least two of the three required meetings occur during class.
-- Presentation PDF committed under course/presentations/.
-- Live demo of integrated working software.
-- Separate review.md and retrospective.md under course/iterations/iteration-N/; retrospective uses Keep / Problem / Change / Action.
-- Current documentation snapshots as assigned.
-- Annotated tag iteration-1-submission pushed to origin.
-
-**Where documented in GitHub:** GitHub Project; course/iterations/iteration-1/; course/presentations/; Issues; PRs; commits; tests; docs/; tag iteration-1-submission
-
-**Project views to use:** Product Backlog; Current Iteration — planning snapshot; Current Iteration — results snapshot; Team Contributions; Engineering & Quality Work; Decisions & Investigations; Remaining Backlog; Stand-Up Issues filter
-
-**What to submit in LMS:**
-
-- Iteration 1 presentation PDF
-- Project view snapshots/links
-- Stand-up Issue links
-- Repository URL and tag name
-- Retrospective and review links
-
-**Quality indicators:**
-
-- Done items have credible evidence: PRs, commits, tests, documentation, investigation, ADR, recommendation, or demo evidence.
-- Incomplete or blocked work is not hidden.
-- Individual contribution is visible through stand-ups, Issues, PRs/commits, documents, and other evidence.
-- Tag identifies the exact submitted repository state.
-
-## 5. Iteration 2 Submission (10/27)
-
-**Purpose:** Provide a point-in-time snapshot of the GitHub project record at the Iteration 2 deadline, including what was planned, what was completed, and what remains.
-
-**Required contents/activities:**
-
-- Sponsor planning record with Iteration Goal.
-- Current Iteration — planning snapshot view captured after planning.
-- Current Iteration — results snapshot view captured at deadline; incomplete and blocked work must remain visible.
-- Product Backlog snapshot.
-- Team Contributions snapshot.
-- Engineering & Quality Work snapshot.
-- Formal stand-up Issue links; at least two of the three required meetings occur during class.
-- Presentation PDF committed under course/presentations/.
-- Live demo of integrated working software.
-- Separate review.md and retrospective.md under course/iterations/iteration-N/; retrospective uses Keep / Problem / Change / Action.
-- Current documentation snapshots as assigned.
-- Annotated tag iteration-2-submission pushed to origin.
-
-**Where documented in GitHub:** GitHub Project; course/iterations/iteration-2/; course/presentations/; Issues; PRs; commits; tests; docs/; tag iteration-2-submission
-
-**Project views to use:** Product Backlog; Current Iteration — planning snapshot; Current Iteration — results snapshot; Team Contributions; Engineering & Quality Work; Decisions & Investigations; Remaining Backlog; Stand-Up Issues filter
-
-**What to submit in LMS:**
-
-- Iteration 2 presentation PDF
-- Project view snapshots/links
-- Stand-up Issue links
-- Repository URL and tag name
-- Retrospective and review links
-
-**Quality indicators:**
-
-- Done items have credible evidence: PRs, commits, tests, documentation, investigation, ADR, recommendation, or demo evidence.
-- Incomplete or blocked work is not hidden.
-- Individual contribution is visible through stand-ups, Issues, PRs/commits, documents, and other evidence.
-- Tag identifies the exact submitted repository state.
-
-## 6. Iteration 3 Submission (11/19)
-
-**Purpose:** Provide a point-in-time snapshot of the GitHub project record at the Iteration 3 deadline, including what was planned, what was completed, and what remains.
-
-**Required contents/activities:**
-
-- Sponsor planning record with Iteration Goal.
-- Current Iteration — planning snapshot view captured after planning.
-- Current Iteration — results snapshot view captured at deadline; incomplete and blocked work must remain visible.
-- Product Backlog snapshot.
-- Team Contributions snapshot.
-- Engineering & Quality Work snapshot.
-- Formal stand-up Issue links; at least two of the three required meetings occur during class.
-- Presentation PDF committed under course/presentations/.
-- Live demo of integrated working software.
-- Separate review.md and retrospective.md under course/iterations/iteration-N/; retrospective uses Keep / Problem / Change / Action.
-- Current documentation snapshots as assigned.
-- Annotated tag iteration-3-submission pushed to origin.
-
-**Where documented in GitHub:** GitHub Project; course/iterations/iteration-3/; course/presentations/; Issues; PRs; commits; tests; docs/; tag iteration-3-submission
-
-**Project views to use:** Product Backlog; Current Iteration — planning snapshot; Current Iteration — results snapshot; Team Contributions; Engineering & Quality Work; Decisions & Investigations; Remaining Backlog; Stand-Up Issues filter
-
-**What to submit in LMS:**
-
-- Iteration 3 presentation PDF
-- Project view snapshots/links
-- Stand-up Issue links
-- Repository URL and tag name
-- Retrospective and review links
-
-**Quality indicators:**
-
-- Done items have credible evidence: PRs, commits, tests, documentation, investigation, ADR, recommendation, or demo evidence.
-- Incomplete or blocked work is not hidden.
-- Individual contribution is visible through stand-ups, Issues, PRs/commits, documents, and other evidence.
-- Tag identifies the exact submitted repository state.
-
-## 7. Project Documentation Set (11/19)
-
-**Purpose:** Create durable documentation that supports users, future developers, deployment/operations, sponsor handoff, testing, and security maintenance.
-
-**Required contents/activities:**
-
-- User Guide
-- Deployment Guide
-- Development Guide
-- Project Handoff FAQ
-- Testing Plan
-- Cybersecurity Assessment and Maintenance Checklist
-- Technical investigations, ADRs, and sponsor recommendations when produced
-
-**Where documented in GitHub:** Version-controlled Markdown under docs/; major changes through Issues/PRs when substantial.
-
-**Project views to use:** Engineering & Quality Work; Documentation work filter; Remaining Backlog
-
-**What to submit in LMS:**
-
-- Current docs/ snapshot as required by iteration
-- Final completed documentation set
-- Links from README
-
-**Quality indicators:**
-
-- Documentation matches the delivered system, not the original plan.
-- Audience is clear: user, developer, deployer, sponsor/future maintainer.
-- Known limitations and handoff/account ownership concerns are explicit.
-
-## 8. Final README, Handoff Record, and Demo Video (11/19)
-
-**Purpose:** Provide a clear repository landing page, durable handoff documentation, and a demonstration of the delivered system without maintaining a separate course website.
-
-**Required contents/activities:**
-
-- README reflects the delivered project, major completed features, current/deployment status, and team.
-- README links to User, Development, Deployment, Testing, Security, FAQ, final demo video, GitHub Project, and relevant course deliverables.
-- Final video demonstrates actual working functionality in a logical workflow.
-- Remaining Backlog is visible for sponsor/future development team.
-- Known limitations and future work are documented in the appropriate handoff artifact.
-
-**Where documented in GitHub:** README.md; docs/; course/presentations/; GitHub Project; final demo-video link.
-
-**Project views to use:** Remaining Backlog; Product Backlog; Current Iteration — results snapshot; Engineering & Quality Work
-
-**What to submit in LMS:**
-
-- Repository/README URL
-- Final video link
-- Final documentation links
-- Remaining Backlog link/snapshot
-- iteration-3-submission tag
-
-**Quality indicators:**
-
-- README is a useful landing page rather than a duplicate documentation site.
-- Final video shows working software, not only slides/screenshots.
-- Sponsor/future team can understand what was delivered, how to use/deploy/maintain it, and what remains.
-
-## 9. Formal Stand-Up Evidence (Weekly - 1 hour after meeting time)
-
-**Purpose:** Document coordination and provide timestamped evidence of sustained individual contribution and follow-through.
-
-**Required contents/activities:**
-
-- Three documented stand-ups per week.
-- At least two of the three occur during scheduled class time.
-- One GitHub Issue per meeting.
-- Each student posts their own comment during the meeting.
-- Comment includes previous commitment/outcome, evidence, work completed, next commitment, blockers/dependencies, collaboration/help, and material AI use if applicable.
-
-**Where documented in GitHub:** GitHub Issues labeled stand-up; individual Issue comments.
-
-**Project views to use:** Stand-Up Issues filter; Team Contributions view for related work
-
-**What to submit in LMS:**
-
-- Links to required stand-up Issues in each iteration submission
-
-**Quality indicators:**
-
-- Comments are contemporaneous and individually authored.
-- Commitments are specific enough to evaluate.
-- Evidence supports claimed work and connects to Issues, PRs, commits, tests, docs, or sponsor work.
-
-## 10. Responsible AI Use (with issues and PR as needed)
-
-**Purpose:** Allow useful AI assistance while preserving student accountability for all project work.
-
-**Required contents/activities:**
-
-- Disclose material AI assistance where the work occurs: Issue, PR, document, investigation, or stand-up.
-- Verify output with tests, review, documentation, experiments, or comparison to requirements.
-- Defend the incorporated work: responsible students can explain how and why it works.
-- Routine autocomplete/minor wording help does not require detailed disclosure unless it materially shapes the work.
-
-**Where documented in GitHub:** Issue/PR descriptions, docs, stand-up comments, presentations when relevant.
-
-**Project views to use:** Engineering & Quality Work; relevant Issue/PR views
-
-**What to submit in LMS:**
-
-- Highlight significant AI use in iteration submission when it affects major artifacts
-
-**Quality indicators:**
-
-- AI use is transparent, verified, and attributable.
-- AI-generated work is not accepted blindly or used to hide lack of understanding.
-
-
-## Standard GitHub Project Views
-
-Teams create six saved views manually using `GitHub-Project-Views-Student-Instructions.md`: 
-
-- Product Backlog, 
-- Current Iteration, 
-- Team Contributions, 
-- Engineering & Quality Work, 
-- Decisions & Investigations, and 
-- Remaining Backlog. 
-
-The same Current Iteration view is captured after planning and again at the deadline; the LMS snapshots preserve Plan versus Results.
-
-
+# CS 495/496 — Spring 2027 Grade-to-Expectation Guide
+
+**Spring 2027 review draft.** Confirm final scoring, dates, assigned-documentation rubric and writing prompts in Blackboard before using this as the published course contract. GitHub is the living engineering record; Blackboard is the official submission/grade record.
+
+## Graded items
+
+Each link explains what is evaluated, what evidence is expected and what to submit. A sprint is called an "Iteration" in the Project field, filenames and tags.
+
+| Graded item | Course weight | Expectations |
+| --- | ---: | --- |
+| Sprint 1 GitHub deliverables (team) | 5% | [Sprint 1 — establish the process](course/expectations/sprint-1-github.md) |
+| Sprint 2 GitHub deliverables (team) | 5% | [Sprint 2 — execute the process consistently](course/expectations/sprint-2-github.md) |
+| Sprint 3 GitHub deliverables (team) | 10% | [Sprint 3 — complete the process and handoff readiness](course/expectations/sprint-3-github.md) |
+| Final project software (team) | 15% | [Delivered feature set](course/expectations/final-software.md) |
+| Assigned project documentation | 10% | [Assigned handoff documentation](course/expectations/assigned-documentation.md) |
+| Sprint 1 presentation | 2% | [Sprint 1 presentation](course/expectations/presentations.md#sprint-1--initial-results) |
+| Sprint 2 presentation | 3% | [Sprint 2 presentation](course/expectations/presentations.md#sprint-2--progress-and-adjustment) |
+| Sprint 3 presentation | 5% | [Sprint 3 presentation](course/expectations/presentations.md#sprint-3--final-outcomes) |
+| Project video | 5% | [Project video](course/expectations/project-video.md) |
+| Individual contributions/discussion participation | 10% | [Individual contribution](course/expectations/individual-work.md#individual-contribution-and-discussion-participation) |
+| Scrum journal | 10% | [Scrum journal](course/expectations/individual-work.md#scrum-journal) |
+| Software engineering white paper | 10% | [Software engineering white paper](course/expectations/individual-work.md#software-engineering-white-paper) |
+| Ethics research white paper | 10% | [Ethics research white paper](course/expectations/individual-work.md#ethics-research-white-paper) |
+| **Total** | **100%** | |
+
+The weights are reconstructed from the supplied course grade components (60% project-related + 40% other; Sprint 3 presentation inferred as 5% from the 10% total). Instructor review is required before publication. The [preliminary presentation and setup](course/expectations/preliminary.md) is an important checkpoint; no separate percentage is asserted.
+
+## Different assessments, different questions
+
+| Assessment | Evaluates | Does not evaluate |
+| --- | --- | --- |
+| Sprint GitHub mechanics | Correct repository/Project/Issue/PR/stand-up workflow; traceability | Number or sophistication of finished product features |
+| Sprint development progress | Credible incremental work, plan vs actual, meaningful and varied evidence, response to blockers | Whether every promised final feature is complete |
+| Sprint documentation | Course records; handoff structure and stage-appropriate progress; correction of earlier problems | Final quality of each student's assigned document |
+| Final software | Agreed feature expectations, working integrated behavior, quality, sponsor/consultant feedback and readiness | Commit counts or mechanical adherence as a substitute for working software |
+| Assigned final documentation | Completeness, accuracy, usability and maintenance value of assigned documents | Mere presence of a folder, template or placeholder |
+| Presentations / video | Communication and demonstrated evidence | A duplicate automatic penalty for GitHub mechanics |
+| Individual contribution / journal | Individual sustained contribution, participation and reflection | Team repository score copied to every individual without separate evidence |
+
+Evidence may support different assessments, but score the actual criterion, do not automatically penalize the same finding twice. If unfinished functionality is honestly recorded and evidence of process is strong, it can receive strong GitHub scores while losing final software points. Conversely, a complete product can receive a strong software score and weak workflow scores.
+
+## Checkpoint progression
+
+| | Preliminary | Sprint 1 | Sprint 2 | Sprint 3 |
+| --- | --- | --- | --- | --- |
+| Mechanics | Configure repo and backlog | Use correct workflow for initial work | Consistent use and traceability; maintain board | Close/replan honestly; freeze and hand off |
+| Progress | Understand sponsor need; select initial work | Initial credible integrated progress and evidence | Sustained incremental work and response to feedback | Completion efforts, integration, quality verification and remaining work |
+| Documentation | Establish structure | Required course records and handoff directories | Initial Markdown content and decisions; feedback on incomplete content | Completed course records and handoff artifacts, test plan/cases/scripts and correction of deficiencies |
+| Feature expectations | Discuss initial scope with sponsor | Agree and refine acceptance criteria | Revisit feature scope and priorities with sponsor | Evaluate final software separately |
+
+## Shared resources
+
+- [GitHub setup](GITHUB-STUDENT-SETUP.md) and [Project views](GitHub-Project-Views-Student-Instructions.md)
+- [Common sprint submission specification](ITERATION-SUBMISSION.md)
+- [Course evidence templates](course/README.md)
+- [Handoff documentation](docs/README.md)
+- [Worked example of traceability](course/expectations/worked-example.md)
+
+Use the course schedule for presentation dates, the announced GitHub evaluation deadline for repository submissions and the Blackboard assignment for exact upload requirements. They need not be the same date. No stand-ups in presentation weeks or spring break. During regular active project weeks, two in-class and one virtual stand-up; students may meet in class independently when the instructor is absent. Submit links to **all scheduled meetings**, not just three total. No grade should be based on a threshold not published to students.

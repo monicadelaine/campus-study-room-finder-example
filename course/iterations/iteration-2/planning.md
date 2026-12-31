@@ -2,7 +2,14 @@
 
 ## Iteration Goal
 
-## Sponsor Planning Notes
+## Sponsor Planning Notes and Scope Changes
+
+Record the agreed outcome, priorities, constraints, unresolved questions and any changed acceptance criteria. Link original issues and approved sponsor evidence.
 
 ## Selected Work
-Use the GitHub **Iteration 2 Plan** view as the living detailed plan. Record important scope/priority decisions here.
+
+Use the GitHub **Current Iteration** view filtered to Iteration 2; capture the planning snapshot when planning is complete. Identify selected work, responsibilities and important dependencies without duplicating all issues.
+
+## Quality and Evidence Plan
+
+How will the team verify acceptance criteria and capture progress evidence?

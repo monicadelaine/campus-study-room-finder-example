@@ -58,3 +58,5 @@ Use:
 - `sprint-3-deliverable`
 
 A Git tag freezes committed repository content. It does **not** freeze GitHub Project/Issue metadata; the committed Project-view screenshots preserve that evidence.
+
+Sprint 3: initial tag and ZIP due Friday April 23 at 11:59 PM; penalty-free changes until Monday April 26 at 1:45 PM. Use a new annotated `sprint-3-deliverable-update` tag if submitting a revision, never move the original tag.

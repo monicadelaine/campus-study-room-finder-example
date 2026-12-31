@@ -60,3 +60,5 @@ At each deadline create and push an annotated tag:
 - `sprint-3-deliverable`
 
 Do not move/delete a submitted tag. The tag freezes repository files, including screenshots saved with the iteration. The final [ZIP](course/expectations/final-zip.md) includes the tagged repository, completed documents and actual video.
+
+Sprint 3: initial tagged ZIP due Friday April 23, 11:59 PM Central; penalty-free updates through Monday April 26, 1:45 PM Central. Use `sprint-3-deliverable-update` for a revision; retain the original tag.

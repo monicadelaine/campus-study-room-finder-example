@@ -21,7 +21,7 @@ Connect Sprint 1 lessons/feedback to the Sprint 2 goal. Show progress since Spri
 
 ## Sprint 3 — Final Outcomes
 
-Summarize overall sponsor problem, agreed feature set vs delivered results, important deviations and reasons, explicit sponsor/consultant feedback, quality/testing results, and individual contributions. Demonstrate the final integrated software, describe deployment/use or handoff readiness, limitations and remaining backlog. Identify decisions/progress across the semester and recommendations for the next team. Commit `course/iterations/iteration-3/presentation.pdf`.
+Summarize overall sponsor problem, agreed feature set vs delivered results, important deviations and reasons, explicit sponsor/consultant feedback, quality/testing results, and individual contributions. Demonstrate the final integrated software, describe deployment/use or handoff readiness, limitations and remaining backlog. Identify decisions/progress across the semester and recommendations for the next team. Commit `course/iterations/iteration-3/presentation.pdf`. Submit it Monday April 26 at 1:45 PM. The initial final ZIP is due Friday April 23 at 11:59 PM; if the PDF or any other tracked material changes, upload the updated tagged ZIP by Monday April 26 at 1:45 PM.
 
 ## Submission / grading
 

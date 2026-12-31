@@ -6,8 +6,9 @@ GitHub is the authoritative engineering record; Blackboard records submissions a
 
 - Presentation PDF: **Monday of the presentation week, 1:45 PM**, for every team, including teams presenting Wednesday.
 - Other assignments: **Wednesday of their scheduled week, 11:59 PM**.
-- Sprint GitHub deliverable: Wednesday of the presentation week at **11:59 PM**, unless an instructor-announced exception applies. Confirm the final Sprint 3 deadline in Blackboard because of the academic calendar cutoff.
-- Submit the Monday version of the presentation PDF to Blackboard; preserve that submitted PDF in the sprint's repository directory. Do not silently replace it with a later revision.
+- Sprint GitHub deliverable: Wednesday of the presentation week at **11:59 PM** for Sprints 1 and 2.
+- **Sprint 3 exception:** the required initial `sprint-3-deliverable` tag and final ZIP are due **Friday, April 23 at 11:59 PM Central**. Penalty-free updates are allowed through **Monday, April 26 at 1:45 PM Central** (the Sprint 3 presentation PDF deadline). Preserve the Friday tag and submitted ZIP; if the repository or video changes, commit and submit a replacement ZIP with a new annotated `sprint-3-deliverable-update` tag. If the final Monday presentation PDF was not in Friday's ZIP, commit it and submit the updated ZIP/tag by Monday. No need to resubmit an identical ZIP.
+- Submit the Monday version of the presentation PDF to Blackboard; preserve that submitted PDF in the sprint's repository directory. Do not silently replace it with a later revision. For Sprint 3, the Friday ZIP is required even though the Monday presentation file may still be in progress.
 
 ## Repository organization
 
@@ -46,7 +47,7 @@ Capture the six required views using their saved filters and the current iterati
 - [ ] Required view screenshots, including planning and results, committed in `views/`.
 - [ ] Links to **every scheduled formal stand-up Issue** for the sprint, with individual comments.
 - [ ] planning.md, review.md, retrospective.md (Keep / Problem / Change / Action), evidence.md.
-- [ ] Monday-submitted presentation PDF, `presentation.pdf`.
+- [ ] Monday-submitted presentation PDF, `presentation.pdf` (for Sprint 3, include the final PDF in the Monday update ZIP if it was not final on Friday).
 - [ ] Current handoff documentation under docs/ according to sprint-specific requirements, plus source/tests and relevant evidence.
 - [ ] Capture results before replanning unfinished work. Done means criteria met with evidence; incomplete and blocked work stays visible.
 - [ ] Commit and push the final sprint state, then create/push the exact annotated tag; submit the repository and tag link through Blackboard.
@@ -63,4 +64,4 @@ Use exactly `sprint-1-deliverable`, `sprint-2-deliverable`, and `sprint-3-delive
 
 ## Final submission
 
-For Sprint 3, also submit a single [final ZIP containing the tagged repository, documents and actual video file](course/expectations/final-zip.md) through Blackboard. The ZIP is a portable copy of the final deliverable, not a substitute for the GitHub tag.
+For Sprint 3, submit by Friday April 23 at 11:59 PM, with penalty-free updates until Monday April 26 at 1:45 PM. Also submit a single [final ZIP containing the tagged repository, documents and actual video file](course/expectations/final-zip.md) through Blackboard. The ZIP is a portable copy of the final deliverable, not a substitute for the GitHub tag.

@@ -13,7 +13,7 @@ body:
     id: location
     attributes:
       label: Meeting Type
-      options: [In class, Outside class]
+      options: [In class, Virtual / outside class]
     validations:
       required: true
   - type: input
@@ -33,9 +33,10 @@ body:
       value: |
         Each student posts their own comment **during the meeting**:
         - Previous commitment and outcome
-        - Evidence
-        - Work completed
+        - Evidence: link a specific PR, commit, test, document change, or other relevant artifact; use new evidence for new work
+        - Work completed and related backlog item(s)
         - Next commitment
         - Blockers/dependencies
         - Collaboration/help
-        - Material AI use, if applicable
+        - Material AI use and how verified, if applicable
+        Close the meeting issue after all required individual updates; do not create stand-up issues for presentation weeks or spring break.

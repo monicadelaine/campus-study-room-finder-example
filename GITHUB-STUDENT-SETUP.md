@@ -22,10 +22,10 @@ Create these six views:
 6. `06 - Remaining Backlog`
 
 The same **Current Iteration** view is used twice for each iteration:
-- immediately after planning → LMS **planning snapshot**
-- at the iteration deadline → LMS **results snapshot**
+- immediately after planning → committed **planning snapshot**
+- at the iteration deadline → committed **results snapshot**
 
-The Project remains a living record. The LMS snapshots preserve the point-in-time plan and result.
+The Project remains a living record. Save the screenshots under `course/iterations/iteration-N/views/` with the other required view screenshots. See the [common submission instructions](ITERATION-SUBMISSION.md).
 
 ## Authentication
 
@@ -48,13 +48,15 @@ Never put GitHub tokens, passwords, private keys, `.env` secrets, or API credent
 At each iteration deadline, create the required annotated repository tag after the submission state has been committed:
 
 ```bash
-git tag -a iteration-1-submission -m "Iteration 1 submission"
-git push origin iteration-1-submission
+git tag -a sprint-1-deliverable -m "Iteration 1 submission"
+git push origin sprint-1-deliverable
 ```
 
 Use:
-- `iteration-1-submission`
-- `iteration-2-submission`
-- `iteration-3-submission`
+- `sprint-1-deliverable`
+- `sprint-2-deliverable`
+- `sprint-3-deliverable`
 
-A Git tag freezes committed repository content. It does **not** freeze GitHub Project/Issue metadata; the LMS Project-view snapshots preserve that evidence.
+A Git tag freezes committed repository content. It does **not** freeze GitHub Project/Issue metadata; the committed Project-view screenshots preserve that evidence.
+
+Sprint 3: initial tag and ZIP due Friday April 23 at 11:59 PM; penalty-free changes until Monday April 26 at 1:45 PM. Use a new annotated `sprint-3-deliverable-update` tag if submitting a revision, never move the original tag.
